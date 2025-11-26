@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="parent.css" />
+<title>Parent</title>
+</head>
+<body>
+<div class="wrapper">
+<h1>Parent Page</h1>
+<p>Testing communication with child iframe.</p>
+
+
+<div class="frame-container">
+<iframe id="wtf" src="http://192.168.100.162:2001/" frameborder="0"></iframe>
+</div>
+
+
+<button id="sendToIframeBtn" class="btn">Send To Child</button>
+<p class="status" id="statusMsg">Waiting for message...</p>
+</div>
+
+
+<script src="parent.js"></script>
+</body>
+</html>
