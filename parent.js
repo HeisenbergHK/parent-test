@@ -3,7 +3,7 @@ console.log("parent.js loaded");
 
 // Listen for messages from iframe
 window.addEventListener("message", function (event) {
-if (event.origin !== "http://192.168.100.162:2001") return;
+if (event.origin !== "https://child-site.netlify.app/") return;
 console.log("Message from iframe:", event.data);
 document.getElementById("statusMsg").textContent = "Received: " + event.data;
 });
@@ -11,7 +11,7 @@ document.getElementById("statusMsg").textContent = "Received: " + event.data;
 
 function sendToIframe() {
 const iframe = document.getElementById("wtf");
-iframe.contentWindow.postMessage("Hello from parent!", "http://192.168.100.162:2001");
+iframe.contentWindow.postMessage("Hello from parent!", "https://child-site.netlify.app/");
 console.log("Message sent to iframe!");
 }
 
